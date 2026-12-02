@@ -435,7 +435,7 @@ function App() {
           <main>
             <section className="hero" id="home">
               <div className="hero-art">
-                <motion.img className="hero-photo" src="/images/rohan-hero.webp" alt="Rohan beside his motorcycle, outlined by golden rim light" fetchPriority="high" initial={{ opacity: 0, scale: 1.045 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.35, ease: [0.22, 1, 0.36, 1] }} />
+                <motion.img className="hero-photo" src={`${import.meta.env.BASE_URL}images/rohan-hero.webp`} alt="Rohan beside his motorcycle, outlined by golden rim light" fetchPriority="high" initial={{ opacity: 0, scale: 1.045 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.35, ease: [0.22, 1, 0.36, 1] }} />
                 <div className="hero-grid" />
               </div>
               <motion.div className="hero-content" initial="hidden" animate="visible" variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.13, delayChildren: 0.25 } } }}>
@@ -461,7 +461,7 @@ function App() {
             </motion.section>
 
             <motion.section className="mystery-story" aria-labelledby="mystery-title" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.14 } } }}>
-              <motion.img className="mystery-photo" src="/images/rohan-mystery.webp" alt="Rohan in a motorcycle helmet, caught in a beam of light" loading="lazy" decoding="async" initial={{ opacity: 0, scale: 1.035 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }} />
+              <motion.img className="mystery-photo" src={`${import.meta.env.BASE_URL}images/rohan-mystery.webp`} alt="Rohan in a motorcycle helmet, caught in a beam of light" loading="lazy" decoding="async" initial={{ opacity: 0, scale: 1.035 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }} />
               <div className="mystery-shade" aria-hidden="true" />
               <motion.div className="mystery-copy" variants={riseIn}>
                 <p className="eyebrow"><span className="red-dot" /> A STORY STILL UNWRITTEN</p>
@@ -494,7 +494,7 @@ function App() {
             <motion.section className="journey-section" id="journey" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.12 }} variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.1 } } }}>
               <div className="journey-intro">
                 <motion.figure className="about-photo-frame" variants={riseIn}>
-                  <motion.img src="/images/rohan-about.webp" alt="Rohan smiling with his dog" loading="lazy" decoding="async" initial={{ opacity: 0, scale: 1.035 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }} />
+                  <motion.img src={`${import.meta.env.BASE_URL}images/rohan-about.webp`} alt="Rohan smiling with his dog" loading="lazy" decoding="async" initial={{ opacity: 0, scale: 1.035 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }} />
                   <figcaption>OFF CAMERA · JUST BEING ME</figcaption>
                 </motion.figure>
                 <p className="eyebrow">THE PERSON BEHIND THE PIXELS</p>
